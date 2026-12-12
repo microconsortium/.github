@@ -1,37 +1,13 @@
 # microconsortium
 
-> One-line description of your organization's mission.
+AI-native engineering: templates, infrastructure and design for projects that
+agents and people build together.
 
-## What we do
+[Website](https://microconsortium.gitlab.io) · [GitLab](https://gitlab.com/microconsortium)
 
-Brief paragraph (2-4 lines) describing your projects and goals. Mention the
-primary technologies or domains you work in. Avoid marketing speak — be
-direct and technical.
+## kit
 
-## Projects
+[![kit by microconsortium](https://raw.githubusercontent.com/microconsortium/kit/main/docs/brand/svg/kit-readme-banner.svg)](https://github.com/microconsortium/kit)
 
-- **[project-name](https://github.com/microconsortium/project-name)** — short
-  description of what it does and why someone should care
-- **[another-project](https://github.com/microconsortium/another-project)** —
-  short description
-
-*Add more projects as you publish them.*
-
-## Get involved
-
-- 📖 Read our [Code of Conduct](./CODE_OF_CONDUCT.md)
-- 🤝 See how to [contribute](./CONTRIBUTING.md)
-- 💬 Join [Discussions](https://github.com/orgs/microconsortium/discussions)
-- 🐛 Report issues in individual project repositories
-
-## Contact
-
-- **General**: info@microconsortium.com
-- **Security disclosures**: security@microconsortium.com
-  ([PGP key](https://microconsortium.com/pgp.asc))
-- **Press**: press@microconsortium.com
-- **Website**: https://microconsortium.com
-
----
-
-*microconsortium is a community-driven open-source initiative.*
+AI-native project foundation by microconsortium: the harness for reliable
+coding agents, with AGENTS.md, skills, linters and git hooks for every stack.
